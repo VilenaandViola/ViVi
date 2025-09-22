@@ -10,6 +10,6 @@ int main(int argc, char **argv)
  printf("Hello %s!\n", name);
  return 0;
 }
-print("Hello, Git!")
+print("Hello, ViVi!")
 print("This is a change.")
 print("This is master change.")
