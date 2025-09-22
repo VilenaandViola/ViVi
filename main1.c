@@ -9,3 +9,6 @@ int main(int argc, char **argv)
  name[strlen(name)-1] = '\0'; /* remove the newline at the end */
  return 0;
 }
+print("Hello, Git!")
+print("This is a change.")
+print("This is master change.")
